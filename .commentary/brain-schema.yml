@@ -1,0 +1,7 @@
+preset: software_project
+requiredFields:
+  - owner
+  - status
+fields:
+  severity: string
+  decision_maker: string
