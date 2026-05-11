@@ -5,3 +5,4 @@ requiredFields:
 fields:
   severity: string
   decision_maker: string
+  reviewer: string

@@ -1,17 +1,15 @@
-# Project Knowledge Brain Fixture
+# Project Graph And Schema Fixture
 
-Feature surface:
-- `brain.basic`
-- `brain.workspace`
-- `brain.basic_review_summary`
-- `brain.graph_review`
-- `brain.custom_schema`
+This branch changes decisions, architecture, incidents, and schema examples.
 
-Intended Commentary URLs:
-- PR review: `/review/github/commentary-dev/commentary-brain-project-fixtures/pull/<pr-number>?brain=1`
-- Direct document: `/review/github/commentary-dev/commentary-brain-project-fixtures/document?branch=main&file=architecture%2Freview-shell.md&brain=1`
+Expected Commentary outcomes:
+- Basic review summary reports changed wiki and control files.
+- Graph review shows added links from the incident page to the branch selector and document shell pages.
+- Custom schema checks flag the incident page missing a required owner field.
+- The branch remains readable for free users, with Pro preview surfaces for graph and schema features.
 
-Expected baseline outcomes:
-- Decisions, architecture, and incidents are grouped as wiki knowledge.
-- Schema examples are present but do not block free reading.
-- Relationship links between decisions and architecture pages are visible.
+Suggested route:
+
+```text
+/review/github/commentary-dev/commentary-brain-project-fixtures/pull/<pr-number>?brain=1&file=incidents%2FRate%20Limit%20Incident.md
+```
